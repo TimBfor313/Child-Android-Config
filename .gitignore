@@ -1,0 +1,16 @@
+# Android / Gradle build outputs
+android-dpc/.gradle/
+android-dpc/local.properties
+android-dpc/build/
+android-dpc/app/build/
+android-dpc/.idea/
+*.iml
+*.keystore
+*.jks
+!debug.keystore
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~

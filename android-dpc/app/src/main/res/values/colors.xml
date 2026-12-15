@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="status_locked_bg">#E8F5E9</color>
+    <color name="status_locked_text">#1B5E20</color>
+    <color name="status_unlocked_bg">#FFF3E0</color>
+    <color name="status_unlocked_text">#E65100</color>
+    <color name="status_warning_bg">#FFEBEE</color>
+    <color name="status_warning_text">#B71C1C</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="background">#F5F7FA</color>
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#5F6368</color>
+</resources>

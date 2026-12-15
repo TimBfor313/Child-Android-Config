@@ -1,0 +1,45 @@
+name: Build ChildGuard APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "android-dpc/**"
+      - ".github/workflows/build-apk.yml"
+  pull_request:
+    paths:
+      - "android-dpc/**"
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android-dpc
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest
+
+      - name: Build ChildGuard Debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Upload ChildGuard APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ChildGuard-Pixel8-APK
+          path: android-dpc/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 90

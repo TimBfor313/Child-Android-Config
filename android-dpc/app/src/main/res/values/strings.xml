@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChildGuard</string>
+    <string name="device_admin_description">Enforces strict download and app-install protection on this Pixel 8 until a parent verifies with their PIN.</string>
+    <string name="channel_unlock_name">Parent Unlock Session</string>
+    <string name="channel_unlock_desc">Shows when downloads are temporarily unlocked and lets you re-lock with one tap.</string>
+</resources>
